@@ -19,7 +19,7 @@
   | Algoritmo | Archivo | Estado |
   |-----------|---------|--------|
   | Quick Sort | `src/quick_sort.cpp` | Pendiente |
-  | Heap Sort | `src/heap_sort.cpp` | Pendiente |
+  | Heap Sort | `src/heap_sort.cpp` | Implementado |
   | AVL Inorder | `src/avl_inorder.cpp` | Pendiente |
 
   ---
@@ -35,6 +35,13 @@
 
   - **Orquestador** (`src/main.cpp`): invoca el generador, ejecuta cada algoritmo
     de ordenamiento y mide su tiempo con `std::chrono::high_resolution_clock`.
+
+  - **HeapSort** (`src/heap_sort.cpp`): recibe el dataset como
+  `std::vector<std::string>`, construye un Max-Heap con
+  `build_max_heap()` en O(n), lo ordena in-place con `heap_sort()`
+  en O(n log n), y estima el consumo de memoria con
+  `estimate_memory_mb()`. No utiliza estructuras auxiliares —
+  espacio auxiliar O(1).
 
   ---
 
