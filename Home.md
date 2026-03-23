@@ -20,7 +20,7 @@
   |-----------|---------|--------|
   | Quick Sort | `src/quick_sort.cpp` | Pendiente |
   | Heap Sort | `src/heap_sort.cpp` | Implementado |
-  | AVL Inorder | `src/avl_inorder.cpp` | Pendiente |
+  | AVL Inorder | `src/avl_inorder.cpp` | Implementado |
 
   ---
 
