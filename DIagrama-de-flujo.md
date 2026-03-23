@@ -1,4 +1,3 @@
-```mermaid
 flowchart TD
     A((Inicio)) --> B["Crear dataset.txt"]
 
@@ -23,12 +22,11 @@ flowchart TD
 
     MAIN --> T1["Medir QuickSort\nstd::chrono"]
     MAIN --> T2["Medir HeapSort\nstd::chrono"]
-    MAIN --> T3["Medir AVL\nstd::chrono"]
+    MAIN --> T3["Medir Red-Black Tree\nstd::chrono"]
 
     T1 -. pendiente .-> QS["quick_sort.cpp\nQuick Sort"]
-    T3 -. pendiente .-> AV["avl_inorder.cpp\nAVL Inorder"]
 
-    T2 --> HS_COPY["Copiar dataset\nhttps heap_dataset = dataset"]
+    T2 --> HS_COPY["Copiar dataset\nstd::vector<string> heap_dataset = dataset"]
     HS_COPY --> HS_BUILD["build_max_heap\nRecorre nodos no-hoja — O(n)"]
     HS_BUILD --> HS_HEAPIFY["heapify\nRepara subárbol raíz i — O(log n)"]
     HS_HEAPIFY --> HS_SORT["heap_sort\nExtrae máximo n veces — O(n log n)"]
@@ -36,9 +34,15 @@ flowchart TD
     HS_MEM -. "⚠ BUG-002: declarada void\nen lugar de double — ver BUGS.md" .-> HS_MEM
     HS_MEM --> HS_OUT["heap_sort.cpp\nImplementado"]
 
+    T3 --> RB_INIT["Inicializar árbol\nroot = nil, nil negro"]
+    RB_INIT --> RB_INS["insert(key)\nInserción BST"]
+    RB_INS --> RB_FIX["insert_fixup\nRecolorear / rotar"]
+    RB_FIX --> RB_IN["inorder\nRecorrido ordenado"]
+    RB_IN --> RB_MEM["estimate_memory_mb\nMemoria total del árbol"]
+    RB_MEM --> RB_OUT["red_black_tree.cpp\nImplementado"]
+
     T1 --> RES["Imprimir resultados\ncout: X ms por algoritmo"]
     HS_OUT --> RES
-    T3 --> RES
+    RB_OUT --> RES
 
     RES --> Z((Fin))
-```
