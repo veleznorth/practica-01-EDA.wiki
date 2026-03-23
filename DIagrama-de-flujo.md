@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A((Inicio)) --> B["Crear dataset.txt"]
 
@@ -46,3 +47,4 @@ flowchart TD
     RB_OUT --> RES
 
     RES --> Z((Fin))
+```
