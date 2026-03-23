@@ -8,7 +8,7 @@
 
   ## Objetivo
 
-  Medir y comparar el rendimiento de **QuickSort**, **HeapSort** y **AVL Tree (Inorder)**
+  Medir y comparar el rendimiento de **QuickSort**, **HeapSort** y **red black tree (Inorder)**
   ordenando el mismo conjunto de datos generado aleatoriamente, e interpretar los
   resultados en función de la complejidad teórica de cada algoritmo.
 
@@ -20,7 +20,7 @@
   |-----------|---------|--------|
   | Quick Sort | `src/quick_sort.cpp` | Pendiente |
   | Heap Sort | `src/heap_sort.cpp` | Implementado |
-  | AVL Inorder | `src/avl_inorder.cpp` | Implementado |
+  | red black tree | `src/red_black_tree.cpp` | Implementado |
 
   ---
 
