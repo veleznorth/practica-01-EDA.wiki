@@ -85,18 +85,18 @@ std::cout << "HeapSort : " << estimate_memory_mb(heap_dataset)
 
 ## Análisis comparativo
 
-| Característica       | HeapSort       | QuickSort      | AVL Inorder    |
+| Característica       | HeapSort       | QuickSort      | RBT Inorder    |
 |----------------------|----------------|----------------|----------------|
 | Mejor caso           | O(n log n)     | O(n log n)     | O(n log n)     |
 | Caso promedio        | O(n log n)     | O(n log n)     | O(n log n)     |
 | Peor caso            | O(n log n)    | O(n²)          | O(n log n)     |
 | Espacio auxiliar     | O(1)          | O(log n)       | O(n)           |
-| Estructura usada     | Max-Heap       | Vector         | Árbol AVL      |
+| Estructura usada     | Max-Heap       | Vector         | Árbol RBT      |
 | In-place             | Sí            | Sí             | No             |
 
 **Ventaja principal de HeapSort:** garantiza O(n log n) en todos
 los casos y no necesita memoria adicional, a diferencia del árbol
-AVL que requiere O(n) extra para los nodos.
+RBT que requiere O(n) extra para los nodos.
 
 ---
 
